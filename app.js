@@ -19,6 +19,11 @@ const PROCEDURES = [
 ];
 
 const HISTORICAL_TESTS = [
+  {id:'lsd-2026-12-20',category:'drivetrain',procedure:'plated-lsd-breakaway-test',date:'2026-12-20',time:null,outcome:'Bench baseline',
+   results:[['3J NXG Performance','27 Nm breakaway on the bench with one output locked'],
+    ['Original pack','Side A 6.46 mm · Side B 5.81 mm · Total 12.27 mm'],
+    ['First trial pack (Option A, untested)','Side A 6.46 mm · Side B 6.20 mm · Total 12.66 mm (+0.39 mm)']],
+   notes:'Target 80 Nm. Option A would replace one 1.21 mm non-friction plate on Side B with a 1.60 mm non-friction plate, keeping the original friction plates and 0.13 mm shim. No extra spacer.'},
   {id:'coolant-temp-2026-11-21',category:'engine',procedure:'coolant-temperature-sensor-ecu-test',date:'2026-11-21',time:null,outcome:'Cold circuit check consistent; hot test pending',
    results:[['ECU','Bosch LE2-Jetronic, 0 280 000 359'],['Cold blue coolant sensor measured directly','Approximately 3.9–4.0 kΩ'],['Sensor loom continuity','Continuity confirmed from blue sensor wiring connector to ECU plug pin 10'],['Cold resistance measured at ECU wiring plug pins 10 and 13','3.9 kΩ'],['Coolant temperature during cold test','Not recorded'],['Warm ECU plug resistance','Not yet tested']],
    notes:'The ECU-plug reading agrees with the direct sensor reading when cold and is compatible with continuity at the time tested. No warm result has been recorded; the test will be repeated after a drive. This does not prove normal sensor behaviour across temperatures or identify the cause of rich running.'},
