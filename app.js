@@ -41,7 +41,9 @@ const HISTORICAL_TESTS = [
     ['Option B — calculated dimensions','Side A 6.46 mm · Side B 6.31 mm · Total 12.77 mm (+0.50 mm) · Side-to-side difference 0.15 mm'],
     ['Option C — alternative (untested)','Replace one Side B 1.21 mm non-friction plate with the 1.60 mm non-friction plate, and replace the 0.13 mm shim with the 0.50 mm spacer.'],
     ['Option C — calculated dimensions','Side A 6.46 mm · Side B 6.57 mm · Total 13.03 mm (+0.76 mm) · Side-to-side difference 0.11 mm'],
-    ['Trial breakaway results','Not yet recorded for any of the three proposed options.']
+    ['Option D — alternative (untested)','Replace one Side B 1.21 mm non-friction plate with the 1.60 mm non-friction plate, and completely remove the original 0.13 mm shim. No replacement spacer.'],
+    ['Option D — calculated dimensions','Side A 6.46 mm · Side B 6.07 mm · Total 12.53 mm (+0.26 mm) · Side-to-side difference 0.39 mm'],
+    ['Trial breakaway results','Not yet recorded for any of the four proposed options.']
    ],
    notes:'Owner reported 3J suggested swapping components and testing, while keeping stack thicknesses relatively even side-to-side. Original and service-kit component thicknesses are recorded as measured; alternative stack totals are calculated, not measured. No trial torque or successful setup is claimed. Confirm suitable plate order, spacer placement and clearances with 3J before use.'},
   {id:'coolant-temp-2026-11-21',category:'engine',procedure:'coolant-temperature-sensor-ecu-test',date:'2026-11-21',time:null,outcome:'Cold circuit check consistent; hot test pending',
