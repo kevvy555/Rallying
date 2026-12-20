@@ -19,10 +19,10 @@ const PROCEDURES = [
 ];
 
 const HISTORICAL_TESTS = [
-  {id:'lsd-2026-12-20',category:'drivetrain',procedure:'plated-lsd-breakaway-test',date:'2026-12-20',time:null,outcome:'Bench baseline; trial options pending',
+  {id:'lsd-2026-12-20',category:'drivetrain',procedure:'plated-lsd-breakaway-test',date:'2026-12-20',time:null,outcome:'Options D and C bench tested; fresh-oil retest pending',
    results:[
     ['3J NXG Performance','27 Nm breakaway on the bench with one output locked'],
-    ['Target breakaway torque','80 Nm (owner target, not a verified manufacturer specification)'],
+    ['Target breakaway torque','94 Nm (revised owner target; previously 80 Nm; not a verified manufacturer specification)'],
     ['Original Side A — non-friction plates','3 × 1.21 mm'],
     ['Original Side A — friction plates','1 × 1.21 mm; 1 × 1.62 mm'],
     ['Original Side A total','6.46 mm'],
@@ -39,13 +39,16 @@ const HISTORICAL_TESTS = [
     ['Option A — calculated dimensions','Side A 6.46 mm · Side B 6.20 mm · Total 12.66 mm (+0.39 mm) · Side-to-side difference 0.26 mm'],
     ['Option B — alternative (untested)','Add the 0.50 mm spacer to Side B, retaining the original 0.13 mm shim and original plates.'],
     ['Option B — calculated dimensions','Side A 6.46 mm · Side B 6.31 mm · Total 12.77 mm (+0.50 mm) · Side-to-side difference 0.15 mm'],
-    ['Option C — alternative (untested)','Replace one Side B 1.21 mm non-friction plate with the 1.60 mm non-friction plate, and replace the 0.13 mm shim with the 0.50 mm spacer.'],
+    ['Option C — alternative (bench tested)','Replace one Side B 1.21 mm non-friction plate with the 1.60 mm non-friction plate, and replace the 0.13 mm shim with the 0.50 mm spacer.'],
     ['Option C — calculated dimensions','Side A 6.46 mm · Side B 6.57 mm · Total 13.03 mm (+0.76 mm) · Side-to-side difference 0.11 mm'],
-    ['Option D — alternative (untested)','Replace one Side B 1.21 mm non-friction plate with the 1.60 mm non-friction plate, and completely remove the original 0.13 mm shim. No replacement spacer.'],
+    ['Option D — alternative (bench tested)','Replace one Side B 1.21 mm non-friction plate with the 1.60 mm non-friction plate, and completely remove the original 0.13 mm shim. No replacement spacer.'],
     ['Option D — calculated dimensions','Side A 6.46 mm · Side B 6.07 mm · Total 12.53 mm (+0.26 mm) · Side-to-side difference 0.39 mm'],
-    ['Trial breakaway results','Not yet recorded for any of the four proposed options.']
+    ['Option D — measured breakaway','50 Nm (up 23 Nm from the 27 Nm original baseline; calculated stack 12.53 mm, +0.26 mm)'],
+    ['Option C — measured breakaway','86 Nm (up 59 Nm from original, up 36 Nm from D; calculated stack 13.03 mm, +0.76 mm; 8 Nm below revised target)'],
+    ['Trial breakaway results','Options A and B remain untested. Options D and C tested on the bench; repeatability and matching oil conditions not yet confirmed.'],
+    ['Next test','Strip and clean plates, apply fresh oil, preserve plate order and orientation, and repeat the option C breakaway test under consistent conditions.']
    ],
-   notes:'Owner reported 3J suggested swapping components and testing, while keeping stack thicknesses relatively even side-to-side. Original and service-kit component thicknesses are recorded as measured; alternative stack totals are calculated, not measured. No trial torque or successful setup is claimed. Confirm suitable plate order, spacer placement and clearances with 3J before use.'},
+   notes:'Owner reported 3J suggested swapping components and testing, while keeping stack thicknesses relatively even side-to-side. Original and service-kit component thicknesses are recorded as measured; alternative stack totals are calculated, not measured. Trial torques are owner-reported bench readings from 20 December 2026, not a confirmed final setup. Fresh-oil retest pending. Confirm suitable plate order, spacer placement and clearances with 3J before use.'},
   {id:'coolant-temp-2026-11-21',category:'engine',procedure:'coolant-temperature-sensor-ecu-test',date:'2026-11-21',time:null,outcome:'Cold circuit check consistent; hot test pending',
    results:[['ECU','Bosch LE2-Jetronic, 0 280 000 359'],['Cold blue coolant sensor measured directly','Approximately 3.9–4.0 kΩ'],['Sensor loom continuity','Continuity confirmed from blue sensor wiring connector to ECU plug pin 10'],['Cold resistance measured at ECU wiring plug pins 10 and 13','3.9 kΩ'],['Coolant temperature during cold test','Not recorded'],['Warm ECU plug resistance','Not yet tested']],
    notes:'The ECU-plug reading agrees with the direct sensor reading when cold and is compatible with continuity at the time tested. No warm result has been recorded; the test will be repeated after a drive. This does not prove normal sensor behaviour across temperatures or identify the cause of rich running.'},
